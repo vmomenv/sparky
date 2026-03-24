@@ -1,0 +1,10 @@
+torch
+torchvision
+torchaudio
+mediapipe
+opencv-python
+numpy
+pillow
+rembg
+requests
+tqdm
